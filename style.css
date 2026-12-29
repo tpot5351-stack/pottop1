@@ -1,0 +1,43 @@
+body{
+    margin: 0;
+    background-color: rgba(55, 255, 0, 0.118);
+    align-items: center;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    justify-content: right;
+    padding: space-between;
+    margin: 20px;
+}
+nav a{
+    text-decoration: none;
+}
+nav a:hover{
+    color: orangered;
+}
+main {
+    text-align: center;
+}
+nav a{
+    padding: 2px;
+}
+#about{
+    text-align: center;
+    list-style-type: none;
+}
+#services{
+    text-align: center;
+}
+footer{
+    margin-top: 80px;
+    text-align: center;
+}
+ul{
+        list-style-type: none;
+
+}
+@media(max-width:480px){
+    
+}
